@@ -12,6 +12,7 @@ namespace MohawkGame2D
     public class Game
     {
         /// <summary>
+        /// test
         ///     Setup runs once before the game loop begins.
         /// </summary>
         public void Setup()
